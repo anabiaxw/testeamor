@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela 1</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Molle:ital@1&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <h1>Confirmação</h1>
+        <h2>Para garantir que é você mesmo, digite seu nome completo abaixo:</h2>
+        <input type="textbox" id="nome" placeholder="Digite seu nome"></input>
+        <br>
+        <button onclick="nomevalido()" style="background-color: rgb(153, 8, 64); display: block; margin: 0 auto;">Enviar</button>
+        <br>
+    </main>
+
+    <script>
+        function nomevalido() {
+            let nome = document.getElementById("nome").value;
+
+            if (nome === "Estevão Carvalho de Almeida") {
+                window.location.href = "tela2.html";
+            } else {
+                alert("Sai daqui! Você não é meu amor!");
+            }
+            }
+    </script>
+</body>
+</html>
